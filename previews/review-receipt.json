@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 296640,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-tumut\\dist\\showground-tumut.10d",
+    "path": "\\/?/<workspace>/poiesis/showground-tumut/dist/showground-tumut.10d",
     "sha256": "300c0b56e3b5ecd89bf1ca4c234188082052bd61dc386f5d2d15a78ae25c44a8"
   },
   "textures": {
