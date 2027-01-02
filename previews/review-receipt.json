@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      246.75,
-      10.779999732971191,
-      246.75
+      251.66314697265625,
+      10.83650016784668,
+      251.66314697265625
     ],
     "bounds_min": [
-      -246.75,
-      0.0,
-      -246.75
+      -251.66314697265625,
+      -0.01589583232998848,
+      -251.66314697265625
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 984.93603515625,
+    "camera_distance": 1004.5445556640625,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      5.389999866485596,
+      5.41030216217041,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 984.93603515625,
+    "requested_camera_distance": 1004.5445556640625,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 17680,
-    "vertex_count": 9020,
+    "triangle_count": 65472,
+    "vertex_count": 32916,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 296640,
-    "path": "\\/?/<workspace>/poiesis/showground-tumut/dist/showground-tumut.10d",
-    "sha256": "300c0b56e3b5ecd89bf1ca4c234188082052bd61dc386f5d2d15a78ae25c44a8"
+    "bytes": 928000,
+    "path": "\\\\?\\C:\\github\\poiesis\\showground-tumut\\dist\\showground-tumut.10d",
+    "sha256": "b33b6061b3ae7622eaf9c5618140a4e64ed78c02a329e80ffe27981f17ddb8d4"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/showground-tumut.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-tumut\\dist\\showground-tumut.hmc",
+    "hmc_sha256": "d1f8c05dc7a634771ac3c36663bfcb7036a94b5398eb7c609ab35f78bf411af7",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 215452,
-      "camera_distance_applied": 984.93603515625,
-      "camera_distance_requested": 984.93603515625,
+      "bytes": 682537,
+      "camera_distance_applied": 1004.5445556640625,
+      "camera_distance_requested": 1004.5445556640625,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        5.389999866485596,
+        5.41030216217041,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "48967f04c7cd2996cc9fd22d35a0dddd31e543bbf37c3a24da5451f4c2aa09dc",
-      "width": 2048
+      "height": 768,
+      "sha256": "7f5536f136ec1c1ad8028e8414bbca2c18da6828c06cb8ff50bbd553f4605f8e",
+      "width": 768
     },
     {
-      "bytes": 161683,
-      "camera_distance_applied": 984.93603515625,
-      "camera_distance_requested": 984.93603515625,
+      "bytes": 671160,
+      "camera_distance_applied": 1004.5445556640625,
+      "camera_distance_requested": 1004.5445556640625,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        5.389999866485596,
+        5.41030216217041,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "5c674ecac58727e9a4e9aec230210ad22524f23d74c407fc2794bab5ea1f8e0c",
-      "width": 2048
+      "height": 768,
+      "sha256": "bade7812fbcbcc098dc1e23eef218b659a0fc5bca0772397b5c5e6af0c2d37c4",
+      "width": 768
     },
     {
-      "bytes": 156775,
-      "camera_distance_applied": 984.93603515625,
-      "camera_distance_requested": 984.93603515625,
+      "bytes": 670492,
+      "camera_distance_applied": 1004.5445556640625,
+      "camera_distance_requested": 1004.5445556640625,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        5.389999866485596,
+        5.41030216217041,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "90d85c11a0f924e9e7c892353456feb917fc70e7eb618c1ef6cbee81554d774d",
-      "width": 2048
+      "height": 768,
+      "sha256": "9caa49d1d2be9df8c7e9c4a78fdb7b5eafaa16bd9c0441c336b8b03b86106d26",
+      "width": 768
     }
   ]
 }
