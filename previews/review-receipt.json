@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 928000,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-tumut\\dist\\showground-tumut.10d",
+    "path": "showground-tumut/dist/showground-tumut.10d",
     "sha256": "b33b6061b3ae7622eaf9c5618140a4e64ed78c02a329e80ffe27981f17ddb8d4"
   },
   "textures": {
     "asset_key": "outputs/showground-tumut.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-tumut\\dist\\showground-tumut.hmc",
+    "hmc_path": "showground-tumut/dist/showground-tumut.hmc",
     "hmc_sha256": "d1f8c05dc7a634771ac3c36663bfcb7036a94b5398eb7c609ab35f78bf411af7",
     "requested": 0,
     "resident": 0
